@@ -14,7 +14,7 @@ Vào [bản mới nhất](https://github.com/tdzard94/ShadowFlowStudio-releases/
 
 ## Đăng nhập
 
-Studio cần **API key** của tài khoản zios.tools: lấy key trên web dashboard của zios.tools và dán vào màn hình đăng nhập. Bản dùng thử dùng được tối đa 5 iPhone.
+Studio cần **API key** của tài khoản zios.tools: lấy key trên web dashboard của zios.tools và dán vào màn hình đăng nhập. Từ bản 0.4.5, Studio không giới hạn số iPhone.
 
 ## Cập nhật
 
